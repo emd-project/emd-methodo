@@ -1,8 +1,8 @@
-# Audit CONTENU & SEO/GEO — 2026-11-30
+# Audit CONTENU & SEO/GEO — 2026-12-14
 
 **Rien à auditer (aucun nouveau site ≤14j non audité pour content).**
 
-- Fenêtre : provisionnés depuis le 2026-11-16 (≤ 14 jours).
+- Fenêtre : provisionnés depuis le 2026-11-30 (≤ 14 jours).
 - Dernier site du `pipeline/provisioned-log.csv` : `fonds-investissement.be` (2026-10-20) — hors fenêtre, et déjà audité (ledger 2026-10-26).
 - Aucun site écrit, ledger `audited-content.csv` inchangé.
 
