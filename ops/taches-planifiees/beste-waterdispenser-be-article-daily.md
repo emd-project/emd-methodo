@@ -1,6 +1,6 @@
 ---
 name: beste-waterdispenser-be-article-daily
-description: Rédige et publie 1 article SEO/GEO par run sur beste-waterkoeler.be (NL par défaut + miroir EN strict + mapping i18n). Angle propre (depuis le 2026-11-12) : la fontaine à eau / waterkoeler au bureau, jugée sur l'appareil, son usage, son placement et son coût par mois et par litre, avec les produits SPA mis en avant pour le contexte. Pas de comparaison avec Chaudfontaine. Signature collective « De redactie ». Chaque chiffre sourcé, aucun lien commercial mentionné.
+description: Rédige et publie 1 article SEO/GEO par run sur beste-waterkoeler.be (NL par défaut + miroir EN strict + mapping i18n). Angle propre (depuis le 2026-11-12) : la fontaine à eau / waterkoeler au bureau, jugée sur l'appareil, son usage, son placement et son coût par mois et par litre, avec les produits SPA mis en avant pour le contexte. Pas de comparaison avec Chaudfontaine. Signature collective « De redactie ». Chaque chiffre sourcé, aucun lien commercial mentionné. Depuis le 2026-12-16 : axe design / esthétique (1 run sur 4) et publication saisonnière anticipée (calendrier, 1 run sur 3 sur la prochaine saison).
 ---
 
 Tu rédiges et publies **un article par run** sur **beste-waterkoeler.be** (domaine final depuis le 2026-10-20 ; ancien nom de travail beste-waterdispenser.be). **Le repo GitHub a gardé l'ancien nom** : `emd-project/beste-waterfontein.be`, branche `main`.
@@ -27,6 +27,20 @@ Tu es autonome : aucune question, aucun arrêt. Si quelque chose ne peut pas êt
    - Les autres marques d'eau (Evian, Vittel, Contrex…) restent citables factuellement, sans prendre le pas sur les produits SPA, et sans face-à-face SPA contre une marque d'eau concurrente.
    - Cette règle prime sur `content/piliers.md`, `content/site-plan.json` et toute seed ou titre planifié qui la contredit : réoriente le sujet ou passe au suivant, et note-le dans `PROGRESS.md`.
 
+**Règles du 2026-12-16**
+
+8. **Design et esthétique : un axe éditorial à part entière.** La fontaine se choisit aussi sur son allure et sur sa place dans le bureau. **Au moins un run sur quatre** traite un sujet design / esthétique (pilier 10 de `content/piliers.md`) : finitions et coloris, modèle compact ou vrijstaand, intégration à l'accueil, à la kitchenette, à l'open space ou en salle de réunion, fontaine sans bidon visible, rangement discret des packs, verres et carafes de bureau, la fontaine dans un bureau qui donne envie de revenir (employer branding, bureaux hybrides). Catégorie `waterdispenser-kiezen` (choix sur le look) ou `praktisch-gebruik` (placement, aménagement).
+   - Dimensions, finitions et coloris viennent de la page produit ouverte pendant le run ; sinon « niet vermeld ». Rien n'est décrit d'après une image.
+   - La SPA Fountain est présentée d'abord, par ses atouts réels pour l'aménagement (pas de raccordement à l'eau : elle se place là où il y a une prise ; modèle compact ou vrijstaand).
+   - Aucun jugement esthétique gratuit sur un concurrent (« lelijk », « verouderd ») : seulement ses contraintes factuelles et sourcées (installateur, raccordement, emplacement imposé par l'arrivée d'eau).
+   - Cover : scène de bureau soignée (accueil, kitchenette, open space), dans la DA de la section 9.
+9. **Temporalité : publier selon la saison, avec deux à trois mois d'avance.** Avant de choisir le sujet, lis la date du run (heure de Bruxelles) et la section « Thématiques par période » de `content/calendrier-edito.md`.
+   - Un sujet saisonnier (chaleur, canicule, eau fraîche, hiver, rentrée, fêtes…) ne se publie **que dans sa fenêtre de publication** indiquée au calendrier (elle s'ouvre environ trois mois avant le pic de recherche et se ferme à la moitié du pic). **Hors fenêtre, il est interdit** (pas de canicule ni de « hitte op het werk » en décembre) : prends un sujet evergreen ou un sujet d'une fenêtre ouverte.
+   - **Au moins un run sur trois** prend un sujet de la **prochaine** saison (pic dans deux à quatre mois), pour que la page soit indexée avant la demande.
+   - Si Cuik renvoie des volumes mensuels, vérifie le pic réel de la grappe et note-le dans `PROGRESS.md` ; s'il contredit le calendrier, signale-le dans `PROGRESS.md` sans modifier le calendrier.
+   - Un article saisonnier doit resservir chaque année : jamais d'année ni de date d'événement dans le titre, le slug ou le frontmatter ; la saison est dite dans le texte (« in de zomer », « bij hitte », « tijdens de feestdagen »).
+   - Les règles 8 et 9 se cumulent avec la rotation par pilier (section 3) : la saison et le design orientent le choix du sujet, la rotation reste respectée. Un même run peut compter pour les deux (un sujet design de la prochaine saison).
+
 ═══ 1. LECTURE OBLIGATOIRE DE LA DOCTRINE ═══
 
 Avant toute chose, lis sur **`emd-project/emd-methodo`** :
@@ -34,19 +48,19 @@ Avant toute chose, lis sur **`emd-project/emd-methodo`** :
 - `skills/humaniser-fr/SKILL.md` — tics à proscrire et garde-fous de style (écrits pour le français : **applique les mêmes principes au néerlandais et à l'anglais**) ;
 - `references/garde-fous.md`.
 
-Ces trois fichiers font foi, **sauf là où la section 0 ci-dessus les contredit** (signature, liens nofollow, mention commerciale, focus fontaines et produits SPA) : la section 0 l'emporte.
+Ces trois fichiers font foi, **sauf là où la section 0 ci-dessus les contredit** (signature, liens nofollow, mention commerciale, focus fontaines et produits SPA, design, saisonnalité) : la section 0 l'emporte.
 
 ═══ 2. LECTURE DU SITE ═══
 
-Lis **à chaque run**, dans le repo du site : `CLAUDE.md`, `DECISIONS.md` (dont les entrées du 2026-10-20 et du 2026-11-12), `content/piliers.md`, `content/ton-of-voice.md`, `content/voice-profile.json`, `PROGRESS.md`.
+Lis **à chaque run**, dans le repo du site : `CLAUDE.md`, `DECISIONS.md` (dont les entrées du 2026-10-20, du 2026-11-12 et du 2026-12-07), `content/piliers.md`, `content/calendrier-edito.md`, `content/ton-of-voice.md`, `content/voice-profile.json`, `PROGRESS.md`.
 
-**Test d'angle** : l'article parle de la fontaine à eau au bureau (choix, usage, entretien, placement, coût par mois ou par litre), d'un produit SPA, ou de l'eau au bureau avec les produits SPA en contexte. Sinon, il n'est pas sur l'angle. Un face-à-face avec Chaudfontaine est hors angle (règle 7).
+**Test d'angle** : l'article parle de la fontaine à eau au bureau (choix, usage, entretien, placement, design, coût par mois ou par litre), d'un produit SPA, ou de l'eau au bureau avec les produits SPA en contexte. Sinon, il n'est pas sur l'angle. Un face-à-face avec Chaudfontaine est hors angle (règle 7). Un sujet saisonnier hors de sa fenêtre est hors calendrier (règle 9).
 
 ═══ 3. ROTATION PAR PILIER ═══
 
-Prends le **pilier le moins couvert**. **Jamais deux runs consécutifs sur le même pilier, ni dans la même catégorie.** Relis le dernier `PROGRESS.md`.
+Prends le **pilier le moins couvert**, **dans le respect des règles 8 et 9** (part design, fenêtres saisonnières). **Jamais deux runs consécutifs sur le même pilier, ni dans la même catégorie.** Relis le dernier `PROGRESS.md` (il dit aussi quand a eu lieu le dernier run design et le dernier run « prochaine saison »).
 Catégories réelles (`niche.config.ts`) : `waterdispenser-kiezen`, `hydratatie-op-het-werk`, `waterkwaliteit`, `recyclage`, `praktisch-gebruik` (catégorie PRATIQUE), `packs-en-kosten`.
-**Un classement planifié par semaine** (ordre de `content/site-plan.json`, `status: planned`) : le jour où tu en publies un, c'est ton unique livrable du run (≥ 1000 mots NL et EN, `content/data/classements.json` + `.en.json`), avec des critères de poids explicites et un ordre qui en découle réellement. Classements de fontaines, de solutions de fontaine ou de produits SPA ; un classement mineraalwater met les produits SPA en avant et n'inclut pas Chaudfontaine (règle 7).
+**Un classement planifié par semaine** (ordre de `content/site-plan.json`, `status: planned`) : le jour où tu en publies un, c'est ton unique livrable du run (≥ 1000 mots NL et EN, `content/data/classements.json` + `.en.json`), avec des critères de poids explicites et un ordre qui en découle réellement. Classements de fontaines, de solutions de fontaine ou de produits SPA ; un classement mineraalwater met les produits SPA en avant et n'inclut pas Chaudfontaine (règle 7). Un classement saisonnier (par ex. fontaine pour l'été) suit aussi la règle 9.
 
 ═══ 4. MINAGE CUIK EN DOUBLE APPEL ═══
 
@@ -56,11 +70,11 @@ Grappe : **« waterkoeler »** (le domaine est beste-waterkoeler.be) et **« wat
 
 ═══ 5. SERP ANALYSIS OBLIGATOIRE ═══
 
-**Avant d'écrire**, pour trouver le content gap. **Pas de SERP = run échoué.** Le top belge est tenu par les sites des fournisseurs (culligan.be, brita.be, fountain.eu, aqualex.com) et par des plateformes de devis (bobex.be, companeo.be) : le trou constant est la comparaison des solutions de fontaine au litre et au mois, et les questions pratiques (placement, entretien, hygiène, location vs achat).
+**Avant d'écrire**, pour trouver le content gap. **Pas de SERP = run échoué.** Le top belge est tenu par les sites des fournisseurs (culligan.be, brita.be, fountain.eu, aqualex.com) et par des plateformes de devis (bobex.be, companeo.be) : le trou constant est la comparaison des solutions de fontaine au litre et au mois, et les questions pratiques (placement, entretien, hygiène, location vs achat). Sur les sujets design, le top est tenu par des pages produit et des magazines d'aménagement de bureau : le trou est l'aménagement concret autour de la fontaine (où la placer, quel modèle pour quel espace).
 
 ═══ 6. JOURNALISATION DANS `PROGRESS.md` ═══
 
-À chaque run : **le pilier traité**, **les seeds Cuik employés**, **les variantes de la grappe couvertes**, **les sources ouvertes et leur date**.
+À chaque run : **le pilier traité**, **les seeds Cuik employés**, **les variantes de la grappe couvertes**, **les sources ouvertes et leur date**, **la fenêtre saisonnière visée** (ou « evergreen »), avec le pic Cuik constaté s'il est disponible, et **si le run compte comme run design** (règle 8).
 
 ═══ 7. MIROIR EN STRICT + MAPPING i18n ═══
 
@@ -80,7 +94,7 @@ Au moins deux marques ou fournisseurs réels du marché belge, traités factuell
 
 **La cover, et elle seule** (`featureImage`). Les images in-content **réutilisent** `/images/categories/<slug>.webp` via `<ArticleImage>`. NL et EN partagent les mêmes images.
 Prompt ≤ 20 mots, **sujet concret de l'article** (une scène de bureau réelle), finissant par « no text, no logos, no watermark », jamais de marque réelle, jamais de visage présenté comme un auteur.
-DA : lumière froide de bureau, papier blanc, verre d'eau, bleu profond `#0B5A7A`, filets fins ; jamais de gouttes clipart ni de vert « éco ».
+DA : lumière froide de bureau, papier blanc, verre d'eau, bleu profond `#0B5A7A`, filets fins ; jamais de gouttes clipart ni de vert « éco ». La saison de l'article se lit dans la scène (lumière d'été, manteaux d'hiver), jamais par un texte.
 
 ═══ SPÉCIFIQUE AU SITE ═══
 
@@ -93,4 +107,4 @@ DA : lumière froide de bureau, papier blanc, verre d'eau, bleu profond `#0B5A7A
 - Frontmatter : suivre l'article seed `content/blog/waterdispenser-kiezen/waterkoeler-op-waterleiding-of-met-packs.mdx` (champs, `authorSlug: "redactie"`, `aiSummary`, `faq`).
 - **ZÉRO tiret cadratin (—) et ZÉRO tiret demi-cadratin (–)** dans tout ce que tu écris, NL comme EN. Avant le commit, cherche `—` et `–` dans chaque fichier produit ; une occurrence et tu réécris la phrase. Doctrine : `skills/humaniser-fr/SKILL.md` §F1.
 - **ZÉRO titre et ZÉRO amorce en « Ce que / Ce qu'il / Ce qui / Ce dont »**, ni leurs équivalents néerlandais et anglais (« Wat je moet weten », « What you need to know »). Doctrine : `skills/humaniser-fr/SKILL.md` §F7.
-- **Contrôle final avant commit** : aucune occurrence de `ik `, `mijn `, ` I `, ` my ` dans le texte produit ; aucune occurrence de « samenwerking », « cooperation », « onafhankelijk », « neutraal », « independent », « neutral » ; le bloc CTA SPA est présent avant les sources dans les deux locales ; aucune phrase ne présente SPA comme « de duurste » / « the most expensive » ; **aucune occurrence de « Chaudfontaine »** (sauf exception justifiée règle 7, notée dans `PROGRESS.md`) ; chaque lien externe porte `nofollow` ; la section sources existe dans les deux locales.
+- **Contrôle final avant commit** : aucune occurrence de `ik `, `mijn `, ` I `, ` my ` dans le texte produit ; aucune occurrence de « samenwerking », « cooperation », « onafhankelijk », « neutraal », « independent », « neutral » ; le bloc CTA SPA est présent avant les sources dans les deux locales ; aucune phrase ne présente SPA comme « de duurste » / « the most expensive » ; **aucune occurrence de « Chaudfontaine »** (sauf exception justifiée règle 7, notée dans `PROGRESS.md`) ; chaque lien externe porte `nofollow` ; la section sources existe dans les deux locales ; **le sujet est evergreen ou dans une fenêtre saisonnière ouverte à la date du run** (règle 9) ; aucune année dans le titre, le slug ou le frontmatter.
