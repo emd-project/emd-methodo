@@ -1,0 +1,142 @@
+---
+title: "Is a hybrid car worth it? The break-even calculator"
+description: "A full hybrid pays back in about five years at 15,000 km a year, a plug-in hybrid rarely before fifteen. Break-even calculator built on type-approval fuel figures, corrected by the gap measured by the European Commission, prices of 23 December 2026."
+featureImage: "/images/categories/fiscalite-et-budget.jpeg"
+publishedAt: "2026-12-23"
+updatedAt: "2026-12-23"
+readingTimeMin: 9
+categorie: "fiscalite-et-budget"
+authorSlug: "olivier-m"
+tags: ["is a hybrid worth it", "hybrid break-even", "payback period", "hybrid price premium", "real-world fuel consumption", "WLTP", "MHEV", "HEV", "PHEV", "Renault Clio E-Tech", "Toyota Corolla Hybrid", "plug-in hybrid", "Wallonia", "Brussels", "Flanders", "Belgium"]
+aiSummary:
+  - "A Renault Clio E-Tech full hybrid 160 (HEV) costs €2,200 more than the Clio TCe 115 EDC and pays back in 5.1 years at 15,000 km a year, 40% of it in town, with 95 E10 petrol at €1.770 a litre (official maximum price on 23 December 2026)."
+  - "The calculation starts from type-approval fuel figures and raises them by 23.7%, the gap measured by the European Commission on petrol cars and non-plug-in hybrids registered in 2021."
+  - "The town share matters a lot: the same Clio pays back in 9.2 years with 10% urban driving and in 3.2 years with 80%, because a hybrid keeps roughly a fifth of its saving outside built-up areas."
+  - "A plug-in that costs €7,000 more than the petrol version, charged at home and driving 43% of its kilometres on electricity, needs 16 years in Wallonia and 13.8 years in Flanders. Never plugged in, it never pays back."
+faq:
+  - q: "Is a hybrid car worth it?"
+    a: "A full hybrid often is, within five to eight years, if you drive 15,000 km a year with a fair share of town driving. A 48 V mild hybrid takes longer because it saves little. A plug-in hybrid paid out of your own pocket rarely pays back before fifteen years, and never if it is not plugged in."
+  - q: "How do you work out whether a hybrid pays for itself?"
+    a: "Divide the purchase premium by the yearly fuel saving. For the saving, take both type-approval fuel figures, raise them by 23.7% to approach real-world use, multiply the gap by your kilometres and by the price per litre. The calculator on this page adds a correction for your share of town driving."
+  - q: "How many kilometres a year make a hybrid worth it?"
+    a: "There is no single threshold: it depends on the premium and the saving. For a hybrid that costs €2,200 more and uses 1 l/100 km less on paper, count 6.1 years at 15,000 km and 3.6 years at 25,000 km, with 40% town driving. At 8,000 km a year it takes 11.4 years."
+  - q: "Why not use the brochure fuel figures directly?"
+    a: "Because they are measured in a laboratory and real-world use exceeds them. The European Commission measured a 23.7% gap on 2021 petrol cars and non-plug-in hybrids. As the gap affects both versions, it also widens the hybrid's saving in litres, so it shortens the payback period slightly."
+  - q: "Is a plug-in hybrid worth it for a private buyer?"
+    a: "Rarely on fuel alone. It costs several thousand euros more and part of the saving goes on electricity. In this page's example, 16 years in Wallonia, 15.8 in Brussels, 13.8 in Flanders. It mainly makes sense as a company car, which this calculation does not cover."
+  - q: "Does the registration tax change the result?"
+    a: "A little, and differently in each Region, which is why the calculator leaves it out. In Flanders the tax depends on CO2 and favours the hybrid; in Wallonia a coefficient reduces it; in Brussels only power and age count. If you know the gap for your Region, add it to the premium."
+---
+
+A full hybrid pays for itself in a little over five years at 15,000 km a year, a plug-in hybrid rarely before fifteen. It all comes down to three numbers you already have: the purchase premium, the fuel gap between the two versions and your mileage. The calculator below combines them from type-approval figures, corrected for what cars actually burn.
+
+At the after-sales desk of a dealership in Hainaut, I ran this sum a hundred times on the corner of an order form. It was always wrong in the same direction: we took the catalogue figures, and three years later the customer found out the car drank more than expected. Both versions did, by the way. That detail changes everything.
+
+<RentabiliteHybrideCalc />
+
+## Is a hybrid car worth it?
+
+A full hybrid (HEV) usually is, if you keep the car more than five years and your trips go through town. A 48 V mild hybrid (MHEV) saves so little fuel that it pays back slowly, unless its premium is small. A plug-in hybrid (PHEV) paid out of your own pocket almost never pays back on petrol alone.
+
+The example preloaded in the tool is a car you can still buy in Belgium with and without hybridisation, in the same trim: the Renault Clio techno. The E-Tech full hybrid 160 (HEV) sells for €2,200 more than the TCe 115 with the EDC automatic gearbox, according to prices checked on renault.be on 2 November 2026. Owners measure it at around 4.7 l/100 km (Motor1, 6 February 2026), and its traction battery is covered for 8 years or 160,000 km. Result with 15,000 km a year and 40% town driving: €435 saved each year, 5.1 years to pay back the premium.
+
+## How does the calculator get from brochure to road?
+
+It raises both type-approval fuel figures by the same percentage, then works on the gap in litres.
+
+Since 2021, every new car sold in the EU carries a fuel meter whose data go back to Brussels. The [European Commission published the first assessment on 18 March 2024](https://climate.ec.europa.eu/news-other-reads/news/first-commission-report-real-world-co2-emissions-cars-and-vans-using-data-board-fuel-consumption-2024-03-18_en): petrol cars registered in 2021 use on average 23.7% more than their WLTP value. The technical detail of the report is telling. This "petrol" group mixes combustion cars, mild hybrids and full hybrids, because the Commission does not separate them. So there is no official figure per architecture, and I will not make one up: the tool applies 23.7% to both versions, and you can change the value.
+
+The gap is not closing. The [ICCT ran the exercise again in June 2026](https://theicct.org/publication/real-world-co2-emission-values-vehicles-europe-jun26/) on the same meters: 18% in 2021, 19% in 2023 for all combustion cars and non-plug-in hybrids together, with a different weighting method.
+
+Why raise both versions and not just the hybrid? Because the brochure flatters everyone. If the petrol Clio uses 6.31 litres instead of 5.1 and the hybrid 4.82 instead of 3.9, the gap grows from 1.2 to 1.48 litres per 100 km. The real saving is bigger than the advertised one, and the payback slightly shorter. Counter-intuitive, and simple arithmetic.
+
+## Why does the share of town driving change the result so much?
+
+Because a hybrid earns its fuel saving by braking, and you brake mostly in town.
+
+The WLTP cycle, the one behind type-approval figures, covers 34% of its distance in its low and medium phases: 7.85 km out of 23.27 km for a class 3 car, under EU regulation 2017/1151. If your trips are more urban than that, your hybrid will save more than the advertised gap. If they are more rural, less.
+
+How much less? You need a car sold as petrol and as hybrid, measured in town and on the open road with the same protocol. The [official US figures for the 2023 Toyota Corolla](https://www.fueleconomy.gov/feg/bymodel/2023_Toyota_Corolla.shtml) allow it: the 2.0 petrol does 32 miles per gallon in the city and 41 on the highway, the Corolla Hybrid 53 and 46. Converted into fuel per kilometre, the hybrid keeps 21% of its town saving on the highway. The Corolla 1.8 Hybrid is a full hybrid (HEV), measured at 3.9 l/100 km by Motor1 on its test of 29 March 2019, and Toyota Belgium covers its battery for 5 years or 100,000 km, extendable to 10 years with servicing in the network.
+
+That 21% is an order of magnitude, not a law. The US highway cycle runs slower than our 120 km/h motorways, where a hybrid loses even more, as shown in our article on [the hybrid on the motorway](/en/blog/comprendre-hybride/hybrid-car-on-the-motorway-vs-diesel). The value is editable in the tool.
+
+| Town share, Clio E-Tech 160 | Real saving per 100 km | Saving per year | Pays back in |
+|---|---|---|---|
+| 10% | 0.90 l | €239 | 9.2 years |
+| 20% | 1.15 l | €304 | 7.2 years |
+| 34% (WLTP cycle) | 1.49 l | €396 | 5.6 years |
+| 40% | 1.64 l | €435 | 5.1 years |
+| 60% | 2.13 l | €566 | 3.9 years |
+| 80% | 2.62 l | €696 | 3.2 years |
+
+Calculations of 23 December 2026: €2,200 premium, 15,000 km a year, petrol at €1.770 a litre.
+
+## Clio E-Tech 160 against Clio TCe 115 EDC: the worked example
+
+Here is the tool's case, done by hand. Fuel figures come from the Renault price list valid from 3 November 2026: 5.1 l/100 km for the TCe 115 EDC, 3.9 for the E-Tech 160, the low end of each WLTP range.
+
+1. Real-world consumption of the petrol car: 5.1 × 1.237 = 6.31 l/100 km.
+2. Real-world consumption of the hybrid: 3.9 × 1.237 = 4.82 l/100 km, a saving of 1.48 litres.
+3. Terrain correction for 40% town driving: (0.40 + 0.60 × 0.21) ÷ (0.337 + 0.663 × 0.21) = 0.526 ÷ 0.477 = 1.104. The saving rises to 1.64 litres.
+4. So the hybrid uses 6.31 − 1.64 = 4.67 l/100 km on this profile.
+5. Petrol car fuel over 15,000 km: 6.31 × 150 × 1.770 = €1,675.
+6. Hybrid fuel: 4.67 × 150 × 1.770 = €1,240.
+7. Saving: €435 a year. Payback: 2,200 ÷ 435 = 5.1 years, about 75,900 km.
+
+After five years, the hybrid has not quite caught up with the petrol car (€8,400 of premium and fuel against €8,375). After ten, it is €2,150 ahead. If you change cars every four years, it earns you nothing, and that is as useful to know as the rest.
+
+<ArticleImage src="/images/categories/fiscalite-et-budget.jpeg" alt="Vehicle documents, car keys and a calculator on a wooden table, blue screen lit in the background" caption="Compare the premium with the petrol version in the same trim and, if possible, with the same gearbox." />
+
+## How many years does a hybrid take to pay back, by mileage?
+
+The next table gives the order of magnitude without using the tool. It assumes a €2,200 premium, a petrol version at 5.5 l/100 km type-approved, 40% town driving and petrol at €1.770. The first column is the type-approval gap between the two versions, the one you read on spec sheets.
+
+| Type-approval gap | 8,000 km a year | 15,000 km a year | 25,000 km a year |
+|---|---|---|---|
+| 0.5 l/100 km | €97 a year, 22.8 years | €181 a year, 12.1 years | €302 a year, 7.3 years |
+| 1.0 l/100 km | €193 a year, 11.4 years | €362 a year, 6.1 years | €604 a year, 3.6 years |
+| 1.5 l/100 km | €290 a year, 7.6 years | €544 a year, 4.0 years | €906 a year, 2.4 years |
+| 2.0 l/100 km | €387 a year, 5.7 years | €725 a year, 3.0 years | €1,208 a year, 1.8 years |
+
+Calculations of 23 December 2026, fuel only, no discounting and no change in pump prices.
+
+A 48 V mild hybrid usually saves half a litre on paper: the first row is its row. At that rate, only a high-mileage driver pays back a €2,200 premium. For a low-mileage driver, a mild hybrid only makes sense if it costs next to nothing extra, which happens when the manufacturer no longer sells anything else.
+
+## What happens with a plug-in hybrid that is never plugged in?
+
+It never pays back, and the tool refuses to show a saving in that case.
+
+A plug-in hybrid whose battery stays empty drives like a full hybrid carrying one to two hundred kilos of extra battery. On 2021 petrol plug-ins, the European Commission measured real-world consumption at 3.38 times the weighted brochure value: the average of drivers who rarely plug in. The detail is in our article on [plug-in hybrid real-world fuel consumption](/en/blog/comprendre-hybride/plug-in-hybrid-real-world-fuel-consumption).
+
+If you can charge at home, the tool switches method. It takes the empty-battery figure from the certificate of conformity, raises it by 23.7%, applies it to the kilometres driven on the engine, and counts electricity on the others at your Region's price. By default, 43% of kilometres on electricity: the share I derived in September 2026 from owner logs of the Kia Niro plug-in, not the share assumed by type approval.
+
+Take a fictional plug-in sold €7,000 above its petrol version, type-approved at 5.5 l/100 km with an empty battery against 6.0 for the petrol car, 15,000 km a year. In Wallonia, the saving is €437 a year, 16 years to pay back the premium. With 70% of kilometres on electricity, it still takes 11.7.
+
+## Which mistakes distort the payback calculation?
+
+The ones I saw most often, on the customer's side as on the salesman's:
+
+- comparing the hybrid with the manual petrol version, when the hybrid imposes an automatic: on the Clio the premium goes from €2,200 to €4,300, as detailed in our article on the [hybrid price premium](/en/blog/fiscalite-et-budget/hybrid-car-price-premium-in-belgium);
+- taking a plug-in's weighted consumption, the one-litre figure in the brochure, instead of the empty-battery figure;
+- counting motorway kilometres as town kilometres, or the other way round;
+- forgetting that you will sell the car: a nine-year payback is worth nothing if you keep it for five;
+- assuming petrol will stay at today's price, up or down.
+
+The calculation also leaves out servicing, insurance, depreciation and taxes. They are real costs, but they depend on the model, the Region and how long you keep the car. Putting them into a single formula would give it a precision it does not have.
+
+## Wallonia, Brussels, Flanders: what changes in the calculation?
+
+For a full or mild hybrid, nothing: fuel costs the same maximum price everywhere. For a plug-in, electricity changes from one Region to another. The tool uses the maximum flat amount set for the first quarter of 2027 in circular 2026/C/103, published by [Partena Professional](https://www.partena-professional.be/fr/nos-connaissances/infoflashes/tarif-creg-montants-du-premier-trimestre-2027): 41.88 cents per kWh in Wallonia, 41.36 in Brussels, 36.16 in Flanders. On the fictional plug-in, Flanders pays back the premium in 13.8 years, Brussels in 15.8, Wallonia in 16. Your electricity contract may be cheaper or dearer: replace the value.
+
+Taxes differ a great deal, and I calculated them Region by Region in the article on the [hybrid car registration tax](/en/blog/fiscalite-et-budget/hybrid-car-registration-tax-in-belgium). If you know the tax gap between your two versions, subtract it from the premium before running the calculation.
+
+If the result tells you the hybrid does not pay back, that is no reason to give up on hybrids; it may be a reason to change architecture. The [selection method](/en/choisir/voitures-hybrides) places your use in one of the three, the head-to-head [full hybrid vs plug-in hybrid](/en/blog/comprendre-hybride/full-hybrid-vs-plug-in-hybrid) settles between the two dearer ones, and the [ranking of hybrids sold in Belgium](/en/classement/voitures-hybrides) gives each model's measured consumption and traction battery warranty.
+
+## Sources and dates
+
+- Real-world and type-approval gap: European Commission, staff working document SWD(2024) 59 and press release of 18 March 2024 (petrol 23.7%, petrol plug-ins 238.1%, cars registered in 2021); ICCT, publication of 2 June 2026.
+- WLTP cycle phases: Regulation (EU) 2017/1151, Annex XXI, class 3.
+- Share of saving kept outside town: US EPA, fueleconomy.gov, 2023 Toyota Corolla, read on 23 December 2026.
+- Clio fuel figures: Renault price list valid from 3 November 2026; Belgian prices checked on renault.be on 2 November 2026.
+- Petrol 95 E10 price: official maximum price on 23 December 2026, €1.770 a litre.
+- Electricity price: circular 2026/C/103, first quarter of 2027.
